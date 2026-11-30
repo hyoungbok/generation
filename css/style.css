@@ -175,7 +175,7 @@ header ul a span {display: none;}
 
 /* work */
 
-#works {min-height: 900px; padding-bottom: var(--p_top);}
+#works {min-height: 1100px; padding-bottom: var(--p_top);}
 
 .filters{display: flex; margin: 30px 0;}
 .filters li {cursor: pointer; padding: 4px 16px; border-radius: 10px;}
