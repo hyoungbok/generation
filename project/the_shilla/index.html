@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shilla</title>
+  <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+	<script src="js/swiper-bundle.min.js"></script>
+  <script src="js/script.js" defer></script>
+	<!-- <script src="js/bookings.js" defer></script> -->
+
+</head>
+<body>
+  
+
+  <header>
+    <div class="header_wrap">
+      <h1 class="logo">
+        <a href="index.html"><img src="img/logo.svg" alt="신라호텔"></a>
+      </h1>
+      <nav class="gnb">
+        <ul>
+          <li><a href="#">호텔소개</a>
+            <div class="depth2">
+              <ul>
+                <li><a href="#">호텔소개 서브1</a></li>
+                <li><a href="#">호텔소개 서브2</a></li>
+                <li><a href="#">호텔소개 서브3</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="#">객실</a></li>
+          <li><a href="#">다이닝</a></li>
+          <li><a href="#">웨딩 &amp; 컨벤션</a>
+            <div class="depth2">
+              <ul>
+                <li><a href="#">웨딩 서브1</a>
+								</li>
+                <li><a href="#">웨딩 서브2</a>
+									<ul class="depth3">
+										<li><a href="#">웨딩depth3 서브1</a></li>
+										<li><a href="#">웨딩depth3 서브2</a></li>
+										<li><a href="#">웨딩depth3 서브3</a></li>
+									</ul>
+								</li>
+                <li><a href="#">웨딩 서브3</a>
+									<ul class="depth3">
+										<li><a href="#">웨딩depth3 서브1</a></li>
+										<li><a href="#">웨딩depth3 서브2</a></li>
+										<li><a href="#">웨딩depth3 서브3</a></li>
+										<li><a href="#">웨딩depth3 서브4</a></li>
+										<li><a href="#">웨딩depth3 서브5</a></li>
+									</ul>
+								</li>
+                <li><a href="#">웨딩 서브4</a>
+									<ul class="depth3">
+										<li><a href="#">웨딩depth3 서브1</a></li>
+										<li><a href="#">웨딩depth3 서브2</a></li>
+									</ul>
+								</li>
+              </ul>
+						</div>
+					</li>
+          <li><a href="#">부대시설</a></li>
+        </ul>
+      </nav>
+      <nav class="utill">
+        <ul>
+          <li><a href="#">로그인</a></li>
+          <li><a href="#">회원가입</a></li>
+          <li><a href="#">예약확인</a></li>
+        </ul>
+      </nav>
+      <div class="reserve_btn_box">
+        <div class="reserve_scroll"><button type="button">예약하기</button></div>
+      </div>
+    </div>
+  </header>  <!-- // header -->
+  
+  <main>
+    <div class="booking">
+      <div>
+        <button type="button" class="date"><span class="date_text"></span> <img src="img/date.png" alt="달력"> </button>
+				<button type="button" class="guest_info">
+					객실 &middot; <span>성인 1</span> <span>어린이 0</span> <span>유아 0</span> 
+				</button>
+        <div class="reserve_scroll"><button type="button">예약하기</button></div>
+      </div>
+      <div class="calendar_wrap">
+        <div class="calendar">
+					<button type="button" class="prev_arrow">&lt;</button>
+						<div class="month">
+						<div class="this_month">
+							<h3 class="month_title this_title"></h3>
+							<div class="week_day">
+								<div class="sun day">일</div>
+								<div class="mon day">월</div>
+								<div class="tue day">화</div>
+								<div class="wed day">수</div>
+								<div class="thu day">목</div>
+								<div class="fri day">금</div>
+								<div class="sat day">토</div>
+							</div>
+								<div class="date_grid"></div>
+						</div>
+						<div class="next_month">
+							<h3 class="month_title next_title"></h3>
+							<div class="week_day">
+								<div class="sun day">일</div>
+								<div class="mon day">월</div>
+								<div class="tue day">화</div>
+								<div class="wed day">수</div>
+								<div class="thu day">목</div>
+								<div class="fri day">금</div>
+								<div class="sat day">토</div>
+							</div>
+								<div class="date_grid"></div>
+						</div>
+					</div>
+					<button type="button" class="next_arrow">&gt;</button>
+					<div class="calendar_btn">
+						<button class="cancel">취소</button>
+						<button class="confirm">확인</button>
+					</div>
+				</div>
+      </div>
+			<div class="guest_panel_wrap">
+				<div class="guest_panel">
+								<div class="guest_list">
+						<div class="guest_item">
+							<strong>객실</strong><span class="count">1</span>
+						</div>
+						<div class="guest_item">
+							<strong>성인</strong><button type="button" class="minus">-</button><span class="count">1</span><button type="button" class="plus">+</button>
+						</div>
+						<div class="guest_item">
+							<strong>어린이</strong><button type="button" class="minus">-</button><span class="count">0</span><button type="button" class="plus">+</button>
+						</div>
+						<div class="guest_item">
+							<strong>유아</strong><button type="button" class="minus">-</button><span class="count">0</span><button type="button" class="plus">+</button>
+						</div>
+					</div>
+				
+					<p class="guest_warning"></p>
+					<div class="guest_btn">
+						<button type="button" class="cancel">취소</button>
+						<button type="button" class="confirm">확인</button>
+					</div>
+							</div>
+			</div>
+    </div>
+
+    <div class="visuals">
+      <ul>
+        <li><span class="hidden">Ai제작한 호텔 전경</span></li>
+      </ul>
+    </div>
+
+    <section class="text_center">
+      <h2>Room Promotions</h2>
+      <p>다양한 혜택과 함께 특별한 휴식을 완성해 보세요.</p>
+      <div class="promotion_photos">
+        <div class="photo_list">
+          <a href="#">
+            <img src="img/promotions01.jpg" alt>
+            <div class="dimmed">
+              <h3>Little Ladies and Gentlemen</h3>
+              <p>작은 신사와 숙녀를 위한 특별한 시간,<br>애프터눈 티와 함께 배우는<br>첫 번째 호텔 에티켓 클래스를 경험해보세요</p>
+            </div>
+          </a>
+        </div>
+        
+        <div class="photo_list">
+          <a href="#">
+            <img src="img/promotions02.jpg" alt>
+            <div class="dimmed">
+              <h3>Little Ladies and Gentlemen</h3>
+              <p>작은 신사와 숙녀를 위한 특별한 시간,<br>애프터눈 티와 함께 배우는<br>첫 번째 호텔 에티켓 클래스를 경험해보세요</p>
+            </div>
+          </a>
+        </div>
+        
+        <div class="photo_list">
+          <a href="#">
+            <img src="img/promotions03.jpg" alt>
+            <div class="dimmed">
+              <h3>Mom & Baby Bliss</h3>
+              <p>아기와 함께하는 첫 호캉스.<br>가족의 따스한 사랑을 담아낸 특별한<br>선물과 함께 아이와의 행복한 순간을 선사합니다.</p>
+            </div>
+          </a>
+        </div>
+        
+        <div class="photo_list">
+          <a href="#">
+            <img src="img/promotions04.jpg" alt>
+            <div class="dimmed">
+              <h3>Memorable Moment</h3>
+              <p>영원히 기억하고 싶은 순간,<br>그 하루를 선물합니다.</p>
+            </div>
+          </a>
+        </div>
+        
+        <div class="photo_list">
+          <a href="#">
+            <img src="img/promotions05.jpg" alt>
+            <div class="dimmed">
+              <h3>Family Moment</h3>
+              <p>사랑하는 아이와 함께 보내는 시간.<br>가족과 함께 소중한 추억을 만들어 보세요.</p>
+            </div>
+          </a>
+        </div>
+        
+        <div class="photo_list">
+          <a href="#">
+            <img src="img/promotions06.jpg" alt>
+            <div class="dimmed">
+              <h3>Dear Mom & Dad</h3>
+              <p>소중한 사람에게 정성과 감사의 마음을 담아<br>편안한 휴식과 의미 있는 선물을 전달해 보세요.</p>
+            </div>
+          </a>
+        </div>
+        
+
+      </div>
+    </section>
+
+    <section class="our_rooms">
+      <div class="center">
+        <h2>Our Rooms</h2>
+        <p>모던한 인테리어와 아늑함으로 편안한 공간을 제공합니다.</p>
+        <ul class="tab_btn">
+          <li class="active" data-tab="standard"><button type="button">STANDARD</button></li>
+          <li data-tab="exexutive"><button type="button" >EXECUTIVE</button></li>
+          <li data-tab="suite"><button type="button" >SUITE</button></li>
+        </ul>
+        <div class="rooms_wrap active" data-contents="standard">
+          <div class="rooms_photo"><img src="img/our_rooms01.jpg" alt="STANDARD ROOM"></div>
+          <div class="rooms_text">
+            <h3>A Timeless<br>Stay in Seoul</h3>
+            <p>서울의 중심에서 만나는 편안한 휴식</p>
+            <a href="#" class="btn_box">객실 보기<img src="img/right_btn.svg" alt></a>
+          </div>
+        </div>
+        <div class="rooms_wrap" data-contents="exexutive">
+          <div class="rooms_photo"><img src="img/our_rooms02.jpg" alt="STANDARD ROOM"></div>
+          <div class="rooms_text">
+            <h3>Elevated Comfort,<br>Exceptional Stay</h3>
+            <p>한층 여유로운 공간에서 누리는 특별한 휴식</p>
+            <a href="#" class="btn_box">객실 보기<img src="img/right_btn.svg" alt></a>
+          </div>
+        </div>
+        <div class="rooms_wrap" data-contents="suite">
+          <div class="rooms_photo"><img src="img/our_rooms03.jpg" alt="STANDARD ROOM"></div>
+          <div class="rooms_text">
+            <h3>A Private<br>Retreat in Seoul</h3>
+            <p>서울에서 만나는 가장 특별한 휴식</p>
+            <a href="#" class="btn_box">객실 보기<img src="img/right_btn.svg" alt></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="long_banner">
+      <h2>머무는 모든 순간이 예술이 되는 곳</h2>
+      <p>세심한 배려가 깃든 공간과 미식,<br>그리고 여유로운 휴식이 당신의 일상을 특별한 기억으로 채웁니다.</p>
+    </div>
+
+		<!-- swiper Centered Scrollbar  Effect fade -->
+    <section class="dining">
+      <div>
+				<h2>The Art of Fine Dining</h2>
+				<p>서울신라호텔이 제안하는 다채롭고 품격 있는<br>미식을 만끽해 보세요.</p>
+				<a href="#" class="btn_box">자세히보기<img src="img/right_btn.svg" alt></a>
+				<div class="dining_photo swiper">
+          <ul class="swiper-wrapper">
+						<li class="swiper-slide"><img src="img/dining01.jpg" alt="양식"></li>
+						<li class="swiper-slide"><img src="img/dining02.jpg" alt="한식"></li>
+						<li class="swiper-slide"><img src="img/dining03.jpg" alt="일식"></li>
+					</ul>
+				</div>
+			</div>
+      <div class="dining_rooms swiper">
+        <ul class="swiper-wrapper">
+          <li class="swiper-slide"><img src="img/dining_room01.jpg" alt="양식 식당룸"></li>
+          <li class="swiper-slide"><img src="img/dining_room02.jpg" alt="한식 식당룸"></li>
+          <li class="swiper-slide"><img src="img/dining_room03.jpg" alt="일식 식당룸"></li>
+        </ul>
+				
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-scrollbar"></div>
+
+      </div>
+    </section>
+
+
+    <section class="text_center center">
+      <h2>Moments of Celebration</h2>
+      <p>한 해의 끝자락을 특별하게 채워줄 한정 컬렉션과<br>고품격 미식 이벤트를 지금 만나보세요.</p>
+      <div class="celebration_wrap">
+        <div class="celebration_photo"><img src="img/celebration01.jpg" alt="딸기케이크"></div>
+        <div class="celebration_text">
+          <h3>The Signature Strawberry Shortcake</h3>
+          <p>신선한 딸기와 부드러운 생크림이 어우러져<br>입안 가득 은은하게 퍼지는 달콤한 풍미<br>계절이 선사하는 가장 클래식한 즐거움을 만나보세요.</p>
+          <p class="year">2026. 11. 27 ~ 2027. 04. 15</p>
+          <a href="#" class="btn_line">자세히보기<img src="img/right_btn.svg" alt></a>
+        </div>
+      </div>
+      
+      <div class="celebration_wrap reverse">
+        <div class="celebration_photo"><img src="img/celebration02.jpg" alt="홀리데이케이크"></div>
+        <div class="celebration_text">
+          <h3>The Art of Celebration</h3>
+          <p>한 해의 가장 빛나는 계절, 패스트리 부티크의<br>홀리데이 컬렉션이 연말의 순간을 더욱 특별하게 완성합니다.</p>
+          <p class="year">2026. 11. 27 ~ 2027. 04. 15</p>
+          <a href="#" class="btn_line">자세히보기<img src="img/right_btn.svg" alt></a>
+        </div>
+      </div>
+      
+      <div class="celebration_wrap">
+        <div class="celebration_photo"><img src="img/celebration03.jpg" alt="자몽빙수와 로제샴페인"></div>
+        <div class="celebration_text">
+          <h3>Rose Jewel Grapefruit Bingsu</h3>
+          <p>루비 자몽의 산뜻함과 돔 페리뇽 샴페인 젤리가 어우러진 프리미엄 빙수<br>돔 페리뇽 로제 샴페인의 페어링이 특별한 순간을 선사합니다.</p>
+          <p class="year">2026. 11. 27 ~ 2027. 04. 15</p>
+          <a href="#" class="btn_line">자세히보기<img src="img/right_btn.svg" alt></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="text_center">
+      <h2>Experiences</h2>
+      <p>서울 신라 호텔과 주변으로 이어지는 여정 속에서<br>머무는 순간을 한층 다채롭게 만들어 줄 경험을 소개합니다.</p>
+      <ul class="experiences">
+				<li class="active">
+          <div class="experience_text">
+            <h3>Curated by The Shilla Seoul</h3>
+            <div class="desc_box">
+              <p>호텔 내 특별한 장소에서 선보이는 문화 체험.<br>서울신라호텔에서만 만나볼 수 있는 장소에서 뜻깊은 체험을 선사합니다.</p>
+              <a href="#" class="btn_box">자세히보기<img src="img/right_btn_w.svg" alt></a>
+            </div>
+          </div>
+        </li>
+        
+				<li>
+          <div class="experience_text">
+            <h3>리움미술관</h3>
+            <div class="desc_box">
+              <p>마리오 보타, 장 누벨, 렘 콜하스 등 세계적인 건축가 3인이 설계한 독특한<br>건축물 자체가 하나의 거대한 예술 작품으로 다가옵니다.</p>
+              <a href="#" class="btn_box">자세히보기<img src="img/right_btn_w.svg" alt></a>
+            </div>
+          </div>
+        </li>
+        
+				<li>
+          <div class="experience_text">
+            <h3>국립중앙박물관</h3>
+            <div class="desc_box">
+              <p>서울 용산 가족공원 내에 위치한 국립중앙박물관은<br>한국의 유구한 역사와 문화를 한눈에 볼 수 있는 국내 최대 규모의 박물관입니다.</p>
+              <a href="#" class="btn_box">자세히보기<img src="img/right_btn_w.svg" alt></a>
+            </div>
+          </div>
+        </li>
+        
+				<li>
+          <div class="experience_text">
+            <h3>전쟁기념관</h3>
+            <div class="desc_box">
+              <p>서울 용산에 위치한 전쟁기념관은 한반도의 5천 년 전쟁사를 총망라하여<br>전시하는 국내 유일의 종합 군사 박물관입니다.</p>
+              <a href="#" class="btn_box">자세히보기<img src="img/right_btn_w.svg" alt></a>
+            </div>
+          </div>
+        </li>
+        
+			</ul>
+    </section>
+
+    <section class="location">
+      <h2>Location</h2>
+      <div>
+        <p>주소 : 서울특별시 중구 OOO</p>
+        <p>대표번호 : <a href="tel:+82-02-0000-0000">+82 - 02 - 0000 - 0000</a></p>
+        <p>주차장 또는 버스 정류장에서 호텔 로비까지 픽업 서비스를 이용할 수 잇습니다.</p>
+      </div>
+      <img src="img/location_map.jpg" alt="지도">
+    </section>
+
+  </main>  <!-- // main -->
+  
+  <footer>
+    <div class="footer_top center">
+      <div>
+        <img src="img/footer_logo.svg" alt="신라호텔">
+        <p><span>(주)신라호텔</span><span>서울특별시 중구</span><br><a href="tel:02-0000-0000">02-0000-0000</a></p>        
+      </div>
+      <div>
+        <ul>
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">오는길</a></li>
+          <li><a href="#">공지사항</a></li>
+          <li><a href="#">문의하기</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">더 신라 소개</a></li>
+          <li><a href="#" class="bold">개인정보처리방침</a></li>
+          <li><a href="#">이메일무단수집금지</a></li>
+          <li><a href="#">영상정보처리기기운영 / 관리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer_bottom center">
+      <div>
+        <ul>
+          <li>대표이사 : 이OO</li>
+          <li>(주)호텔신라 서울틀별시 중구</li>
+          <li>사업자등록번호 : 000-00-000000</li>
+          <li>통신판매신고번호</li>
+        </ul>
+
+        <ul>
+          <li><a href="#"><img src="img/insta_icon.svg" alt="인스타"></a></li>
+          <li><a href="#"><img src="img/facebook_icon.svg" alt="페이스북"></a></li>
+          <li><a href="#"><img src="img/kakao_icon.svg" alt="카카오"></a></li>
+        </ul>
+      </div>
+      <small>본 사이트는 포트폴리오용으로 만들어진 가상 사이트입니다.<br>사이트에 사용된 제품 이미지 및 콘텐츠의 저작권은 회사명에 있습니다.<br>디자이너의 기획과 연출을 바탕으로 AI 이미지 및 가상 모델 제작, 레퍼런스를 활용하였습니다.<br>COPYRIGHTⓒ 이형복. ALL RIGHTS RESERVED.</small>
+    </div>
+  </footer>  <!-- // footer -->
+
+
+  	<aside class="scroll_top">
+		  <a href="#"><img src="img/top_arrow.svg" alt="top button"></a>
+	  </aside>
+
+</body>
+</html>
