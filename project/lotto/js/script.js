@@ -104,15 +104,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
 			// 번호에 따라 공 배경색 변경
 			if (lotto[i] < 10) {
-				number.style.backgroundColor = "#fdba74";
+				number.style.backgroundColor = "#F4B183";
 			} else if (lotto[i] < 20) {
-				number.style.backgroundColor = "#a8dadc";
+				number.style.backgroundColor = "#8FD3D8";
 			} else if (lotto[i] < 30) {
-				number.style.backgroundColor = "#a5b4fc";
+				number.style.backgroundColor = "#A5B4E8";
 			} else if (lotto[i] < 40) {
-				number.style.backgroundColor = "#fdba74";
+				number.style.backgroundColor = "#F2A6A0";
 			} else {
-				number.style.backgroundColor = "#fda4cf";
+				number.style.backgroundColor = "#D9A6D8";
 			}
 		}
 		resultDiv.appendChild(numberContainer);	 // 완성된 한 줄을 화면에 추가
