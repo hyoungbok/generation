@@ -34,7 +34,43 @@
 				},
 			});
 
+
+			const li = document.querySelectorAll('header .gnb > ul > li');
+			const navUl = document.querySelector('header .gnb > ul');
+			const depth2 = document.querySelectorAll('header .gnb .depth2');
+
+			const menuLinks = document.querySelectorAll('header .gnb > ul > li > a');
+
+			function resetMenu() {
+				depth2.forEach((d) => d.classList.remove('active'));
+				navUl.classList.remove('active');
+				menuLinks.forEach((a) => {
+					a.style.borderBottom = '';
+				});
+			}
+
+			li.forEach((v)=>{
+				const thisDepth2 = v.querySelector('.depth2');
+				const thisLink = v.querySelector(':scope > a')
+				v.addEventListener('mouseenter',()=>{
+					resetMenu();
+					if(thisDepth2){
+						thisLink.style.borderBottom = '2px solid #ffffff';
+
+						thisDepth2.classList.add('active');
+						navUl.classList.add('active');
+					}
+				})
+			});
+			// 마우스가 메뉴 영역 전체를 벗어나면 active 제거
+			navUl.addEventListener('mouseleave', () => {
+				resetMenu();
+			});
+
+
 		})
+
+		
 
 	</script>
 
@@ -46,8 +82,20 @@
 			<h1><a href="index.html"><img src="img/logo.svg" alt="오설록"></a></h1>
 			<nav class="gnb pc">
 				<ul>
-					<li><a href="product_list.html">제품</a></li>
-					<li><a href="event.html">이벤트</a></li>
+					<li><a href="product_list.html">제품</a>
+						<ul class="depth2">
+							<li><a href="#">제품 서브 메뉴1</a></li>
+							<li><a href="#">제품 서브 메뉴2</a></li>
+							<li><a href="#">제품 서브 메뉴3</a></li>
+						</ul>
+					</li>
+					<li><a href="event.html">이벤트</a>
+						<ul class="depth2">
+							<li><a href="#">이벤트 서브 메뉴1</a></li>
+							<li><a href="#">이벤트 서브 메뉴2</a></li>
+							<li><a href="#">이벤트 서브 메뉴3</a></li>
+						</ul>
+					</li>
 					<li><a href="brand_page.html">브랜드 스토리</a></li>
 					<li><a href="gift.html">기프트</a></li>
 					<li><a href="#">티 라이프</a></li>
