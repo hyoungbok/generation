@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Shilla</title>
+  <title>Shilla</title>
   <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
   <link rel="stylesheet" href="css/reset.css">
 	<link rel="stylesheet" href="css/swiper-bundle.min.css">
@@ -84,6 +84,7 @@
   <main>
     <div class="booking">
       <div>
+        <h2 class="hidden">캘린더와 게스트</h2>
         <button type="button" class="date"><span class="date_text"></span> <img src="img/date.png" alt="달력"> </button>
 				<button type="button" class="guest_info">
 					객실 &middot; <span>성인 1</span> <span>어린이 0</span> <span>유아 0</span> 
@@ -95,7 +96,7 @@
 					<button type="button" class="prev_arrow">&lt;</button>
 						<div class="month">
 						<div class="this_month">
-							<h3 class="month_title this_title"></h3>
+							<h3 class="month_title this_title"><span class="hidden">이번달</span></h3>
 							<div class="week_day">
 								<div class="sun day">일</div>
 								<div class="mon day">월</div>
@@ -108,7 +109,7 @@
 								<div class="date_grid"></div>
 						</div>
 						<div class="next_month">
-							<h3 class="month_title next_title"></h3>
+							<h3 class="month_title next_title"><span class="hidden">다음달</span></h3>
 							<div class="week_day">
 								<div class="sun day">일</div>
 								<div class="mon day">월</div>
