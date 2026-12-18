@@ -25,7 +25,7 @@ body {
    01. HEADER
    ========================================================= */
 .header {
-	position: relative;
+	position: sticky;
 	top: 0;
 	z-index: 100;
 	width: 100%;
@@ -2119,7 +2119,6 @@ body {
 }
 .top_button.is_visible {
     bottom: 34px;
-		display: none;
 }
 .top_button img {
 	width: 13px;
