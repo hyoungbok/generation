@@ -2116,6 +2116,7 @@ body {
 	cursor: pointer;
 	transition: background-color .25s, border-color .25s, bottom 0.4s ;
 	border-radius: 50%;
+	z-index: 100;
 }
 .top_button.is_visible {
     bottom: 34px;
